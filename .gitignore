@@ -1,0 +1,12 @@
+# Virtual Environment
+.venv/
+
+# Environment variables
+api.env
+
+# Database files
+checkpoints.db
+
+# Python cache
+__pycache__/
+*.pyc
